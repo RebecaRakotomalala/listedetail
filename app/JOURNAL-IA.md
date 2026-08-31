@@ -1,0 +1,1 @@
+J'ai retenu deux remarques de l'IA : la protection if (produit != null), pertinente ici car elle évite un crash si l'ID ne correspond à aucun produit. La remarque sur le type explicite NavHostController est non pertinente ici : c'est une observation de style sans impact fonctionnel
